@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./capa-github.png" alt="Amamda Ramos Santana | Engenharia de Software" width="100%">
+</p>
+
 ## Hi there 👋
 
 <!--
